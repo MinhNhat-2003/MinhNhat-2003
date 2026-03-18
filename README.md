@@ -1,16 +1,18 @@
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=200&section=header&text=Minh%20Nhat%20🚀&fontSize=40&fontColor=ffffff&animation=fadeIn)
+
 ## Hi there 👋
 
-<!--
-**MinhNhat-2003/MinhNhat-2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Minh Nhat — an AI builder exploring the crypto space.
 
-Here are some ideas to get you started:
+🚀 What I'm building:
+- AI tools for Binance users
+- Trading assistants
+- Crypto learning apps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Focus:
+- Portfolio strategies
+- Trading insights
+- AI automation
+
+🔗 Projects:
+- Smart Trader AI
