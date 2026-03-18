@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=200&section=header&text=Minh%20Nhat%20🚀&fontSize=40&fontColor=ffffff&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,25:1a1a2e,50:6f00ff,75:ff00d4,100:ff77aa&height=220&section=header&text=MinhNhat-2003⚡&fontSize=50&fontAlign=50&fontAlignY=35&animation=twinkling&desc=AI%20x%20Crypto%20Builder&descAlign=50&descAlignY=55&fontColor=ffffff)
 
 ## Hi there 👋
 
